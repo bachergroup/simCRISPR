@@ -1,8 +1,3 @@
----
-output:
-  html_document: default
-  pdf_document: default
----
 # simCRISPR <img src="man/figures/logo.png" align="right" height="139" alt="simCRISPR hex sticker" />
 
 **simCRISPR** is an R package for simulating pooled CRISPR screening data under a wide range of experimental designs, including gene-by-environment (GxE) screens in which cells are exposed to a chemical or other treatment.
@@ -122,6 +117,9 @@ vignette("simCRISPR-pilot-data", package = "simCRISPR")
 | `fit_effect_distribution()` | Estimate an effect distribution from the log2 fold-changes of a pilot or previous screen |
 | `doxo_example` | Example screen data |
 
+## Tutorial
+
+[Full Tutorial](https://bachergroup.github.io/simCRISPR/simCRISPR-pilot-data.html).
 
 ## Citation
 
@@ -139,6 +137,3 @@ Please report bugs and ask questions on the [issue tracker](https://github.com/b
 
 MIT, see `LICENSE`.
 
-## Tutorial
-
-[Read the pilot-data tutorial online](https://bachergroup.github.io/simCRISPR/simCRISPR-pilot-data.html). No installation required.
